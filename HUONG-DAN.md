@@ -4,7 +4,7 @@ Tài liệu này để một phiên Claude (Claude Code hoặc tương đương,
 
 Quy trình và các mẫu chữ lấy từ một bộ hồ sơ đã khai báo thành công cho 3 website thực tế (11/2026 – 12/2026). Cả ba đều bán dịch vụ số; phần dành cho website bán hàng vật lý là suy ra từ cùng khung đó, chưa qua hồ sơ thật.
 
-**Cách dùng (cho người):** mở Claude ở thư mục mã nguồn website, đặt thư mục chứa tài liệu này ở nơi Claude đọc được, rồi nhắn:
+**Cách dùng (cho người):** mở Claude ở thư mục mã nguồn website, đặt tài liệu này ở nơi Claude đọc được, rồi nhắn:
 
 ```
 Đọc file <đường dẫn>/HUONG-DAN.md và làm hồ sơ thông báo Bộ Công Thương cho website này.
@@ -293,12 +293,14 @@ Văn bản áp dụng thay đổi theo thời gian: hồ sơ soạn theo Nghị 
 
 ## Sau khi được duyệt: gắn logo "Đã thông báo Bộ Công Thương"
 
-Cổng cấp một trang hồ sơ công khai dạng `https://online.gov.vn/nen-tang/<mã>`. Ảnh logo nằm cùng thư mục với tài liệu này: `da-thong-bao-bct.png` (230×86). Khi người dùng đưa link:
+Phần này **không làm trong lượt soạn hồ sơ**. Website chưa được duyệt thì chưa có logo và chưa có link hồ sơ; không tự tìm ảnh logo trên mạng để gắn trước.
+
+Khi hồ sơ được duyệt, cổng cấp một trang hồ sơ công khai dạng `https://online.gov.vn/nen-tang/<mã>` kèm logo "Đã thông báo Bộ Công Thương". Lúc đó người dùng đưa cho Claude link hồ sơ và file ảnh logo lấy từ cổng; Claude:
 
 - Chép ảnh vào thư mục ảnh public của site; thêm `moitUrl` vào file `business-info`.
 - Trong footer, dưới khối thông tin doanh nghiệp, đặt logo rộng khoảng 160 px, bấm mở link hồ sơ ở tab mới (`rel="noopener noreferrer"`), alt và title "Đã thông báo Bộ Công Thương".
 
-Chỉ gắn logo khi đã có link hồ sơ thật. Trong lúc chờ duyệt có thể để dòng chữ "Đang khai báo Bộ Công Thương" ở footer, duyệt xong thì gỡ.
+Trong lúc chờ duyệt có thể để dòng chữ "Đang khai báo Bộ Công Thương" ở footer, duyệt xong thì gỡ.
 
 ## Danh sách kiểm cuối
 
